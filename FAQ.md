@@ -1,4 +1,4 @@
-> Documentation for **updateself 2.0.0 (unreleased)**. [Versioned source](https://github.com/spaniakos/update-apt-system/tree/b6bfb0eb2c6a21938289f46f486c5fe5c8f9e5ea).
+> Documentation for **updateself 2.0.0 (unreleased)**. [Versioned source](https://github.com/spaniakos/update-apt-system/tree/ff7ca64546d49abb9d41c70d5adc838ad798fcda).
 
 # Frequently asked questions
 
@@ -43,4 +43,4 @@ published releases are public downloads. See [[Packages and Releases|Packages-an
 
 Edit the project's reviewed source documents. Managed Wiki pages are generated
 and can be overwritten by publication; unrelated manual pages are preserved.
-See [Wiki maintenance](https://github.com/spaniakos/update-apt-system/blob/b6bfb0eb2c6a21938289f46f486c5fe5c8f9e5ea/docs/WIKI.md).
+See [Wiki maintenance](https://github.com/spaniakos/update-apt-system/blob/ff7ca64546d49abb9d41c70d5adc838ad798fcda/docs/WIKI.md).

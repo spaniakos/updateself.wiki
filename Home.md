@@ -1,4 +1,4 @@
-> Documentation for **updateself 2.0.0 (unreleased)**. [Versioned source](https://github.com/spaniakos/update-apt-system/tree/b03b2035c8147fa71c2cd8203e8aee7e82e6a88e).
+> Documentation for **updateself 2.0.0**. [Versioned source](https://github.com/spaniakos/update-apt-system/tree/db67408d31daac15568dc815869a4e2eb227e182).
 
 # updateself documentation
 
@@ -8,8 +8,8 @@
 ## Downloads
 
 [Published releases and package downloads](https://github.com/spaniakos/update-apt-system/releases)
-contain installers, checksums and release notes. The first 2.0.0 release is being
-prepared. Until a release is published, use Git installation or signed-in
+contain installers, checksums and release notes. Downloads appear when a release
+is published. For development builds, use Git installation or signed-in
 **Actions → CI → Artifacts** for development packages.
 
 ## First run

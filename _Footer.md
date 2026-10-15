@@ -1,1 +1,1 @@
-updateself **2.0.0 (unreleased)** · [[Home]] · [[Command reference|Command-Reference]] · [Edit documentation sources](https://github.com/spaniakos/update-apt-system/tree/b03b2035c8147fa71c2cd8203e8aee7e82e6a88e/docs)
+updateself **2.0.0** · [[Home]] · [[Command reference|Command-Reference]] · [Edit documentation sources](https://github.com/spaniakos/update-apt-system/tree/db67408d31daac15568dc815869a4e2eb227e182/docs)

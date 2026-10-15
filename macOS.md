@@ -1,4 +1,4 @@
-> Documentation for **updateself 2.0.0**. [Versioned source](https://github.com/spaniakos/update-apt-system/tree/db67408d31daac15568dc815869a4e2eb227e182).
+> Documentation for **updateself 2.0.0**. [Versioned source](https://github.com/spaniakos/update-apt-system/tree/8dd4a3d069b9daa208d9cf95c27eed9a3b74053e).
 
 # macOS
 

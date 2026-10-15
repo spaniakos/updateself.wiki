@@ -1,9 +1,16 @@
-> Documentation for **updateself 2.0.0 (unreleased)**. [Versioned source](https://github.com/spaniakos/update-apt-system/tree/ff7ca64546d49abb9d41c70d5adc838ad798fcda).
+> Documentation for **updateself 2.0.0 (unreleased)**. [Versioned source](https://github.com/spaniakos/update-apt-system/tree/b03b2035c8147fa71c2cd8203e8aee7e82e6a88e).
 
 # updateself documentation
 
 **updateself** updates installed system packages and common CLI tools.
 **updsf** invokes the same program; update.sh remains available from a checkout.
+
+## Downloads
+
+[Published releases and package downloads](https://github.com/spaniakos/update-apt-system/releases)
+contain installers, checksums and release notes. The first 2.0.0 release is being
+prepared. Until a release is published, use Git installation or signed-in
+**Actions → CI → Artifacts** for development packages.
 
 ## First run
 

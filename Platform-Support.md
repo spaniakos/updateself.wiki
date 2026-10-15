@@ -1,4 +1,4 @@
-> Documentation for **updateself 2.0.0 (unreleased)**. [Versioned source](https://github.com/spaniakos/update-apt-system/tree/ff7ca64546d49abb9d41c70d5adc838ad798fcda).
+> Documentation for **updateself 2.0.0 (unreleased)**. [Versioned source](https://github.com/spaniakos/update-apt-system/tree/b03b2035c8147fa71c2cd8203e8aee7e82e6a88e).
 
 # Platform support and verification
 

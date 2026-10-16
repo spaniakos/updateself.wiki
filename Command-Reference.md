@@ -1,6 +1,17 @@
-> Documentation for **updateself 2.0.0**. [Versioned source](https://github.com/spaniakos/update-apt-system/tree/8dd4a3d069b9daa208d9cf95c27eed9a3b74053e).
+> Documentation for **updateself 2.1.0**. [Versioned source](https://github.com/spaniakos/updateself/tree/ae558497965228b54381aa7cc9a74bda8b5c49cd).
 
-# CLI reference (2.0.0)
+# CLI reference (2.1.0)
+
+## Self-management (separate from system/tool updates)
+
+- **--check-self-update**: read-only latest stable release check.
+- **--self-update**: update through the detected installation owner.
+- **--uninstall**: remove updateself through that owner.
+- Combine with **--dry-run** for an offline preview or **--yes** for reviewed automation.
+  Self-update/removal ask by default and cannot be combined with component options.
+
+See [self-management](https://github.com/spaniakos/updateself/wiki/Self-Management) for verification, dependencies,
+modified-file retention, configured-repository limitations and recovery.
 
 `updateself`, `updsf` and the checkout's `bash update.sh` accept the same options.
 Long options use separate arguments (`--user alice`), not `--user=alice`.

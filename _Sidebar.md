@@ -3,6 +3,7 @@
 [[Home]]
 [[Installation]]
 [[Command reference|Command-Reference]]
+[[Self-management|Self-Management]]
 
 **Platform guides**
 

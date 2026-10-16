@@ -1,4 +1,4 @@
-> Documentation for **updateself 2.0.0**. [Versioned source](https://github.com/spaniakos/update-apt-system/tree/8dd4a3d069b9daa208d9cf95c27eed9a3b74053e).
+> Documentation for **updateself 2.1.0**. [Versioned source](https://github.com/spaniakos/updateself/tree/ae558497965228b54381aa7cc9a74bda8b5c49cd).
 
 # updateself documentation
 
@@ -7,7 +7,7 @@
 
 ## Downloads
 
-[Published releases and package downloads](https://github.com/spaniakos/update-apt-system/releases)
+[Published releases and package downloads](https://github.com/spaniakos/updateself/releases)
 contain installers, checksums and release notes. Downloads appear when a release
 is published. For development builds, use Git installation or signed-in
 **Actions → CI → Artifacts** for development packages.
@@ -27,13 +27,14 @@ The default skips confirmations. Start with a preview, then review commands with
 
 | Task | Guide |
 | --- | --- |
+| Update or uninstall updateself itself | [Self-management](https://github.com/spaniakos/updateself/wiki/Self-Management) |
 | Install, upgrade, remove or enable completions | [[Installation]] |
-| Select options and components | [Command Reference](https://github.com/spaniakos/update-apt-system/wiki/Command-Reference) |
+| Select options and components | [Command Reference](https://github.com/spaniakos/updateself/wiki/Command-Reference) |
 | Update your platform | [[macOS]], [[Linux]], [[BSD]], [[Nix]] |
-| Understand tool ownership | [Supported Tools](https://github.com/spaniakos/update-apt-system/wiki/Supported-Tools) |
-| Inspect Python and update pip | [Python and pip](https://github.com/spaniakos/update-apt-system/wiki/Python-and-pip) |
-| Download packages or understand CI | [Packages and Releases](https://github.com/spaniakos/update-apt-system/wiki/Packages-and-Releases) |
-| Check compatibility and limitations | [Platform Support](https://github.com/spaniakos/update-apt-system/wiki/Platform-Support) |
+| Understand tool ownership | [Supported Tools](https://github.com/spaniakos/updateself/wiki/Supported-Tools) |
+| Inspect Python and update pip | [Python and pip](https://github.com/spaniakos/updateself/wiki/Python-and-pip) |
+| Download packages or understand CI | [Packages and Releases](https://github.com/spaniakos/updateself/wiki/Packages-and-Releases) |
+| Check compatibility and limitations | [Platform Support](https://github.com/spaniakos/updateself/wiki/Platform-Support) |
 | Resolve failures or skipped tools | [[Troubleshooting]] and [[FAQ]] |
 | See future work | [[Roadmap]] |
 
@@ -42,4 +43,4 @@ with their owner. User tools run under the selected account. Cleanup, supported
 base-system installation and bulk Python updates require explicit options.
 
 Source, contribution instructions and issue reporting live in the
-[project repository](https://github.com/spaniakos/update-apt-system).
+[project repository](https://github.com/spaniakos/updateself).
